@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00bcd4"
+background-color: rgba(13, 27, 42, 0.85); /* Premium dark-ocean theme card */
+secondaryBackgroundColor = "#1b263b"
+textColor = "#e0e1dd"
+font = "sans serif"
